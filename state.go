@@ -1,4 +1,4 @@
-package dorky
+package state
 
 import (
 	"fmt"
